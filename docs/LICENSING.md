@@ -1,30 +1,27 @@
 # Licensing
 
-This repository is source-available, not open source.
+This repository is open source under the [Apache License 2.0](../LICENSE).
 
 ## Which license covers what
 
-- **The work as a whole, and every change made in this fork:** the
-  [PolyForm Noncommercial License 1.0.0](../LICENSE). You may use it, make
-  changes and new works based on it, and distribute it, for noncommercial
-  purposes only. Anyone you give a copy to must also get the license terms
-  (or their URL) and the `Required Notice:` line at the top of LICENSE.
+- **The work as a whole, and every change made in this repository:** the
+  [Apache License 2.0](../LICENSE), with the notices in [NOTICE](../NOTICE).
+  You may use, change and distribute it for any purpose, as long as you pass
+  on the license and the NOTICE file and mark the files you changed.
+- **dusk bot 0.2.44, the base of this edition:** relicensed from the PolyForm
+  Noncommercial License 1.0.0 to the Apache License 2.0 by its copyright
+  holder. The first commit in this repository is that source, unchanged.
 - **The original OpenMausBot code** by Milind Soni and the OpenMausBot
   contributors: the [Apache License 2.0](../third_party/openmausbot/OpenMausBot-Apache-2.0.txt),
-  with its notices in [third_party/openmausbot/NOTICE](../third_party/openmausbot/NOTICE). That code stays
-  available under Apache 2.0.
+  with its notices in [third_party/openmausbot/NOTICE](../third_party/openmausbot/NOTICE).
 
-Files from the original project have been modified in this fork (Apache 2.0,
-section 4(b)). The git history records what changed.
-
-## Commercial use
-
-Commercial use needs a separate license: https://dusk.bot/license.
+Files from the original projects have been modified (Apache 2.0, section
+4(b)). The git history records what changed.
 
 ## Third-party components and trademarks
 
 Bundled third-party software keeps its own licenses; notices, license texts,
 source locations and the SBOM are listed in [third_party/openmausbot/NOTICE](../third_party/openmausbot/NOTICE)
 and [`third_party/`](../third_party/). The OpenMausBot and MausBot names and the
-mascot are trademarks of Supamaus Software Private Limited; neither license
-grants trademark rights.
+mascot are trademarks of Supamaus Software Private Limited; the license grants
+no trademark rights.

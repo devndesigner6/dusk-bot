@@ -1,0 +1,14 @@
+dusk bot
+Copyright 2026 dusk bot
+Copyright 2026 Hemanth Peddada (hemanthme.in)
+
+This product is based on dusk bot 0.2.44
+(https://github.com/DuskBotAI/duskbot), relicensed from the PolyForm
+Noncommercial License 1.0.0 to the Apache License 2.0 by its copyright holder.
+
+dusk bot started as a fork of OpenMausBot by Milind Soni and the OpenMausBot
+contributors, licensed under the Apache License 2.0. That code keeps its
+license and notices in third_party/openmausbot/.
+
+Bundled third-party components keep their own licenses and notices; see
+third_party/.

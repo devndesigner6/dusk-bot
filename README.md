@@ -337,13 +337,13 @@ docs/             guides and references
 <details>
 <summary><b>Is it really free?</b></summary>
 <br>
-Yes, for personal use, with every feature. You only pay for dusk cloud or a work license if you want one. You pay your AI provider on the plan or key you already have; dusk bot never bills you for AI.
+Yes, with every feature. dusk bot is open source under the Apache License 2.0. You pay your AI provider on the plan or key you already have; dusk bot never bills you for AI.
 </details>
 
 <details>
 <summary><b>How is it different from Grok bot?</b></summary>
 <br>
-Same idea, a team of bots you text, but it runs on any AI you already use, on your own computer or server, and your data stays there. It's free for personal use.
+Same idea, a team of bots you text, but it runs on any AI you already use, on your own computer or server, and your data stays there. It's free and open source.
 </details>
 
 <details>
@@ -361,7 +361,7 @@ On this computer, they work while it's awake. Put them on dusk cloud or your own
 <details>
 <summary><b>Can I read and change the code?</b></summary>
 <br>
-Yes. dusk bot is source available under the <a href="LICENSE">PolyForm Noncommercial License</a>: read it, run it, change it and share it (with the license and its required notice) for personal and other noncommercial use. Commercial use needs a <a href="https://dusk.bot/license">separate license</a>. Details in <a href="docs/LICENSING.md">LICENSING</a>.
+Yes. dusk bot is open source under the <a href="LICENSE">Apache License 2.0</a>: read it, run it, change it and share it for any purpose, as long as the license and the <a href="NOTICE">NOTICE</a> file go with it. Details in <a href="docs/LICENSING.md">LICENSING</a>.
 </details>
 
 <details>
@@ -376,7 +376,12 @@ Bug reports, ideas and pull requests are welcome. Start with [CONTRIBUTING.md](C
 
 ## License
 
-Source available under [PolyForm Noncommercial 1.0.0](LICENSE). Free for personal use; commercial use needs a [separate license](https://dusk.bot/license).
+[Apache License 2.0](LICENSE). Notices are in [NOTICE](NOTICE); [LICENSING](docs/LICENSING.md) says which license covers what.
+
+## Credits
+
+- Based on [dusk bot](https://github.com/DuskBotAI/duskbot) 0.2.44, relicensed to Apache-2.0 by its copyright holder. The first commit in this repository is that source, unchanged; the commits after it are new work.
+- dusk bot started as a fork of [OpenMausBot](https://github.com/milind-soni/OpenMausBot) by Milind Soni and its contributors (Apache-2.0).
 
 <br>
 
